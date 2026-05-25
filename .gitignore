@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+# 数据与产物(不发布)
+data/
+result*/
+*.pkl
+*.xlsx
+*.csv
